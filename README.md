@@ -37,8 +37,8 @@ flowchart TD
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/lcsmqt/file-integrity-guard.git
-cd file-integrity-guard
+git clone https://github.com/lcsmqt/Integrity-guard.git
+cd Integrity-guard
 ```
 
 2. Instale as dependências:
@@ -49,7 +49,7 @@ pip install -r requirements.txt
 
 ## Configuração
 
-1. Copie `config.example.yaml` para `config/config.yaml`
+1. Copie `config/config.example.yaml` para `config/config.yaml`
 2. Edite `config/config.yaml` com os caminhos e padrões de exclusão necessários
 
 ## Uso
@@ -86,18 +86,13 @@ Execute os testes com:
 pytest
 ```
 
-## Capturas de Tela
-
-[Adicione capturas de tela aqui]
-
 ## Estrutura do Projeto
 
 ```
-file-integrity-guard/
+Integrity-guard/
 ├── src/
 ├── tests/
 ├── docs/
-├── scripts/
 ├── config/
 ├── samples/
 ├── .github/workflows/
