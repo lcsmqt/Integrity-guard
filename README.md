@@ -123,6 +123,11 @@ Lucas Mesquita - [GitHub](https://github.com/lcsmqt)
 ## Últimas atualizações
 
 <!-- UPDATES:START -->
+- `2026-11-28` — docs: README completo e atualização automática das últimas mudanças
+- `2026-10-21` — docs: corrige URL de clone, caminho do config de exemplo e remove placeholder e pasta inexistente do README
+- `2026-10-02` — Ajusta o codigo para o Ruff exigido pelo CI.
+- `2026-09-18` — fix: corrige LICENSE, exemplo de clone no README e reescreve guia de entrevista
+- `2026-09-16` — Primeiro commit
 <!-- UPDATES:END -->
 
 _Esta lista é atualizada automaticamente a cada push na branch principal._
